@@ -1,5 +1,16 @@
 package week_6;
 
+import java.io.BufferedWriter;
+import java.io.FileWriter;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+
+import static input.InputUtils.intInput;
+import static input.InputUtils.positiveIntInput;
+
 /**
 You work for a recycling company.
 You’d like to collect some statistics on how much each of the houses on a certain street is recycling.
@@ -74,34 +85,50 @@ public class Question_2_Write_Recycling_Report {
     
     
     public int[] getRecyclingPerHouse(int houses) {
-        // TODO Ask user for number of crates for each house. Store in array and return this array.
-        // this method should work for any value of the houses variable.
-    
-        // TODO ask user for input in this method.
 
-        return null;  // TODO delete and replace with your code
+        // this method should work for any value of the houses variable.
+
+        // Creating new int Array that will store number of crates for each house
+        int[] cratesPerHouse = new int[houses];
+
+        // loop for the number of houses and ask user to enter in number of crates each time
+        for (int houseNumber = 0; houseNumber < houses; houseNumber++) {
+            int crates = positiveIntInput("How many crates for house " + houseNumber + "?");
+            cratesPerHouse[houseNumber] = crates; // stores user input into Array at [houseNumber] index
+        }
+
+        return cratesPerHouse;  // Returning int Array to main method.
     }
     
     
     public int calculateTotal(int[] cratesPerHouse) {
-        // TODO calculate and return the total.
+        //  calculate and return the total.
         //  Add up all of the numbers in the array and return the total.
         //  This method should work for any length cratesPerHouse array.
-        
-        return 0;  // TODO delete and replace with your code
+
+        int total = 0;
+
+        for (int number : cratesPerHouse) {
+            total += number;
+        }
+
+        return total;
     }
     
     
     public int calculateMax(int[] cratesPerHouse) {
-        // TODO identify the largest number in the array.
-        //   this method should work for any length cratesPerHouse array.
-        //   You can assume that the cratesPerHouse array contains at least one number.
 
-        // TODO remember to write comments in code
-        //   make sure you understand all of your code - add comments to help me know you do
-        //   if you copy or adapt code from any other source, you MUST add a note with the source
+        /*From class zoom session*/
+        // assume first element is the largest
+        int largestValue = cratesPerHouse[0];
+        for (int crateCount : cratesPerHouse) {
+            if (crateCount > largestValue) {
+                // the current element is larger than any other value we've seen so far
+                largestValue = crateCount; // replace current largest value with the current element
+            }
 
-        return 0; // TODO delete and replace with your code
+        }
+        return largestValue;
     }
     
     
@@ -114,8 +141,16 @@ public class Question_2_Write_Recycling_Report {
         //   make sure you understand all of your code - add comments to help me know you do
         //   if you copy or adapt code from any other source, you MUST add a note with the source
 
+        int smallestValue = cratesPerHouse[0];
+        for (int crateCount : cratesPerHouse) {
+            if (crateCount < smallestValue) {
+                // the current element is larger than any other value we've seen so far
+                smallestValue = crateCount; // replace current largest value with the current element
+            }
 
-        return 0; // TODO delete and replace with your code
+        }
+
+        return smallestValue;
     }
     
     
@@ -130,8 +165,19 @@ public class Question_2_Write_Recycling_Report {
         //
         // Example: if cratesPerHouse is { 1, 0, 3, 0, 2 } the max is 3, and the largest value
         // is in position 2 of the array. So this method should return 2.
-    
-        return 0; // TODO delete and replace with your code
+
+        // Creating a new ArrayList that copies the values of the cratesPerHouse List from the main method.
+        List<Integer> newCratesPerHouse = new ArrayList<>();
+        for (int number : cratesPerHouse) {
+            newCratesPerHouse.add(number); // adding the values into new ArrayList
+        }
+
+        // Can now work with ArrayList methods to make life easier.
+        int max = Collections.max(newCratesPerHouse);
+        int index = newCratesPerHouse.indexOf(max);
+        System.out.println("This is the house with the most: " + index);
+
+        return index;
     }
     
     
@@ -154,5 +200,24 @@ public class Question_2_Write_Recycling_Report {
         The grader is looking for this exact format.
  
         */
+
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(filename))) {
+            for (int houseNumber = 0 ; houseNumber < cratesPerHouse.length; houseNumber++) {
+                int crates = cratesPerHouse[houseNumber];
+                // todo check if crates is 1 or not 1 and write "crate" or "crates"
+                if (crates == 1) {
+                    writer.write("House " + houseNumber + " recycled " + crates + " crate" + "\n");
+                } else {
+                    writer.write("House " + houseNumber + " recycled " + crates + " crates" + "\n"); // todo modify to be in the format "House 5 recycled 3 crates"
+                }
+            }
+
+            // write the final message here Total crates recycled: 15
+            writer.write("Total crates recycled: " + totalCrates + "\n");
+
+        } catch (IOException e) {
+            System.out.println("Error writing report to file");
+        }
+
     }
 }

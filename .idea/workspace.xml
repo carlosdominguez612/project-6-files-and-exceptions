@@ -22,16 +22,12 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="fix package name">
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__edu_minneapolis_input_utils_1_0_2.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__junit_junit_4_12.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_hamcrest_hamcrest_core_1_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+    <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="Question 1 finished!">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Java Autograder 6.iml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/week_6/Question_1_Write_Name_Color_Class_Code.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_6/Question_1_Write_Name_Color_Class_Code.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/week_6/Question_2_Write_Recycling_Report.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_6/Question_2_Write_Recycling_Report.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/week_6/Question_1_Write_Name_Color_Class_Code.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/week_6/Question_1_Write_Name_Color_Class_Code.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/week_6/Question_2_Write_Recycling_Report.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/week_6/Question_2_Write_Recycling_Report.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -175,7 +171,9 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Question_2_Write_Recycling_Report.executor": "Run",
     "JUnit.Question_1_Write_Name_Color_Class_CodeTest.executor": "Run",
+    "JUnit.Question_2_Write_Recycling_ReportTest.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "WebServerToolWindowFactoryState": "false",
     "git-widget-placeholder": "main",
@@ -215,7 +213,7 @@
       <recent name="$PROJECT_DIR$/src/main/java/week_5" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.Question_1_Write_Name_Color_Class_CodeTest">
+  <component name="RunManager" selected="JUnit.Question_2_Write_Recycling_ReportTest">
     <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android App">
       <option name="DEPLOY" value="true" />
       <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
@@ -428,6 +426,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Question_2_Write_Recycling_ReportTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Java_Auto_Grader_6" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="week_6.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="week_6" />
+      <option name="MAIN_CLASS_NAME" value="week_6.Question_2_Write_Recycling_ReportTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="Java Autograder 6" />
       <extension name="coverage">
@@ -439,23 +453,6 @@
       <option name="PACKAGE_NAME" value="week_6" />
       <option name="MAIN_CLASS_NAME" value="week_6.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest" />
       <option name="TEST_OBJECT" value="class" />
-      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest.writeOSName" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="Java Autograder 6" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="week_6.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="week_6" />
-      <option name="MAIN_CLASS_NAME" value="week_6.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest" />
-      <option name="METHOD_NAME" value="writeOSName" />
-      <option name="TEST_OBJECT" value="method" />
       <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -516,17 +513,17 @@
     <list>
       <item itemvalue="Application.Question_7_Write_Operating_System_Info_To_File_In_Data_Directory" />
       <item itemvalue="JUnit.Question_1_Write_Name_Color_Class_CodeTest" />
+      <item itemvalue="JUnit.Question_2_Write_Recycling_ReportTest" />
       <item itemvalue="JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest" />
-      <item itemvalue="JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest.writeOSName" />
       <item itemvalue="JUnit.week_6 in Java Autograder Lab 6" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.Question_2_Write_Recycling_ReportTest" />
         <item itemvalue="JUnit.Question_1_Write_Name_Color_Class_CodeTest" />
         <item itemvalue="JUnit.week_6 in Java Autograder Lab 6" />
         <item itemvalue="JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest" />
         <item itemvalue="Application.Question_7_Write_Operating_System_Info_To_File_In_Data_Directory" />
-        <item itemvalue="JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest.writeOSName" />
       </list>
     </recent_temporary>
   </component>
@@ -585,7 +582,7 @@
       <workItem from="1635549824362" duration="191000" />
       <workItem from="1637158230251" duration="602000" />
       <workItem from="1666217369452" duration="285000" />
-      <workItem from="1729788519947" duration="1758000" />
+      <workItem from="1729788519947" duration="15225000" />
     </task>
     <task id="LOCAL-00017" summary="Placeholder file to make git include the /data/ directory in the project">
       <created>1504554530648</created>
@@ -930,7 +927,7 @@
       <option name="project" value="LOCAL" />
       <updated>1635549999954</updated>
     </task>
-    <option name="localTasksCounter" value="66" />
+    <option name="localTasksCounter" value="67" />
     <servers />
   </component>
   <component name="TodoView">
@@ -971,7 +968,6 @@
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="CHECK_NEW_TODO" value="false" />
-    <MESSAGE value="Q2 clean up test" />
     <MESSAGE value="Removed extra space character in Q7 test" />
     <MESSAGE value="Better test fail message for Q2 writing to wrong file" />
     <MESSAGE value="change lab number to 6, remove one question" />
@@ -996,7 +992,8 @@
     <MESSAGE value="java 16" />
     <MESSAGE value="It's the FILE separator" />
     <MESSAGE value="remove unused dependencies" />
-    <option name="LAST_COMMIT_MESSAGE" value="remove unused dependencies" />
+    <MESSAGE value="Question 1 finished!" />
+    <option name="LAST_COMMIT_MESSAGE" value="Question 1 finished!" />
   </component>
   <component name="antWorkspaceConfiguration">
     <option name="IS_AUTOSCROLL_TO_SOURCE" value="false" />

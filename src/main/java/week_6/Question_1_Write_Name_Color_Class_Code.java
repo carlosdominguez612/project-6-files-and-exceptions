@@ -46,12 +46,15 @@ public class Question_1_Write_Name_Color_Class_Code {
         // TODO Add try-catch blocks to this method. This method should NOT declare that it
         //  throws IOException or any other exceptions.
 
-        try (BufferedWriter bufferedWriter = new BufferedWriter(new FileWriter(filename))) {
-            bufferedWriter.write(name + "\n");
-            bufferedWriter.write(favoriteColor + "\n");
-            bufferedWriter.write(classCode + "\n");
 
-        } catch (IOException e) {
+        // try and do file operations
+        // try with resources - the resources created will automatically be closed and work will be saved
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(filename))) {
+            writer.write(name + "\n");
+            writer.write(favoriteColor + "\n");
+            writer.write(classCode + "\n");
+
+        } catch (IOException e) { // if there's an error, run this code
             System.out.println("Error writing to file." + e);
         }
         
@@ -72,7 +75,7 @@ public class Question_1_Write_Name_Color_Class_Code {
                 line = bufferedReader.readLine();
             }
         } catch (IOException e) {
-            System.out.println("Error writing to file." + e);
+            System.out.println("Error reading file." + e);
         }
  
     }
