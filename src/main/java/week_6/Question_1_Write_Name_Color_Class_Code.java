@@ -1,5 +1,7 @@
 package week_6;
 
+import java.io.*;
+
 /**
  *
  Write a program that uses the buffered classes to write out
@@ -27,8 +29,8 @@ public class Question_1_Write_Name_Color_Class_Code {
 
         String filename = "data.txt";
 
-        String name = "";  //TODO fill in your name
-        String favoriteColor = ""; //TODO fill in your favorite color
+        String name = "Carlos";  // my name
+        String favoriteColor = "Red"; //My favorite color
         int classCode = 2545;
 
         writeToFile(filename, name, favoriteColor, classCode);
@@ -43,6 +45,15 @@ public class Question_1_Write_Name_Color_Class_Code {
         // TODO write the three pieces of information to the file given by filename.
         // TODO Add try-catch blocks to this method. This method should NOT declare that it
         //  throws IOException or any other exceptions.
+
+        try (BufferedWriter bufferedWriter = new BufferedWriter(new FileWriter(filename))) {
+            bufferedWriter.write(name + "\n");
+            bufferedWriter.write(favoriteColor + "\n");
+            bufferedWriter.write(classCode + "\n");
+
+        } catch (IOException e) {
+            System.out.println("Error writing to file." + e);
+        }
         
     }
 
@@ -52,6 +63,17 @@ public class Question_1_Write_Name_Color_Class_Code {
         // TODO read in the data from the file, and print it.
         // TODO Add try-catch blocks to this method.
         //  This method should NOT declare that it throws IOException or any other exceptions.
+
+        try (BufferedReader bufferedReader = new BufferedReader(new FileReader(filename))) {
+
+            String line = bufferedReader.readLine();
+            while (line != null) {
+                System.out.println(line);
+                line = bufferedReader.readLine();
+            }
+        } catch (IOException e) {
+            System.out.println("Error writing to file." + e);
+        }
  
     }
 }
