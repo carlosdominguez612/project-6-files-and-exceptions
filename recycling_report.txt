@@ -1,0 +1,9 @@
+House 0 recycled 1 crate
+House 1 recycled 2 crates
+House 2 recycled 1 crate
+House 3 recycled 2 crates
+House 4 recycled 3 crates
+House 5 recycled 3 crates
+House 6 recycled 2 crates
+House 7 recycled 1 crate
+Total crates recycled = 15
