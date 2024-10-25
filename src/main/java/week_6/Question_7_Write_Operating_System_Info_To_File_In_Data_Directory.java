@@ -1,6 +1,10 @@
 package week_6;
 
 
+import java.io.BufferedWriter;
+import java.io.FileWriter;
+import java.io.IOException;
+
 /**
  *
  **The short version**:
@@ -111,7 +115,30 @@ public class Question_7_Write_Operating_System_Info_To_File_In_Data_Directory {
         // Handle any exceptions in this method. Do not declare that this method throws any exceptions.
         
         // If possible, test your code on two types of operating systems: Windows, and Mac/Linux.
-        
+
+        //Windows must look like this:
+        // C:\Users\16124\IdeaProjects\lab-6-files-and-exceptions-da0134xh\data\os.txt
+
+        //Mac must look like this:
+        // C:/Users/16124/IdeaProjects/lab-6-files-and-exceptions-da0134xh/data/os.txt
+
+        String filename = "os.txt"; // name of new file to create
+        String OS = System.getProperty("os.name"); // Operating system name
+        String rootDir = System.getProperty("user.dir"); // User working directory
+        String separator = System.getProperty("file.separator"); // Character that separates components of a file path
+        String directory =  separator + "data" + separator; // name of directory(folder) where new file will generate
+
+        String fullPath = rootDir + directory + filename; //full location with filename
+
+        System.out.println(OS); //Testing
+        System.out.println(fullPath); //Testing
+
+        try (BufferedWriter bufferedWriter = new BufferedWriter(new FileWriter(fullPath))) {
+            bufferedWriter.write(OS); // writing OS variable to file. variable is operating system name
+        } catch (IOException e) { // catching all IOExceptions and printing message
+            System.out.println("Trouble creating file or accessing directory.");
+        }
+
     }
     
 }
