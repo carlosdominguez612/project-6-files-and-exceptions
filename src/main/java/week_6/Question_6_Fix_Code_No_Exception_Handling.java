@@ -1,6 +1,8 @@
 package week_6;
 
+import java.util.EmptyStackException;
 import java.util.LinkedList;
+import java.util.NoSuchElementException;
 
 /**
  
@@ -51,11 +53,13 @@ public class Question_6_Fix_Code_No_Exception_Handling {
         languages.push("JavaScript");
         languages.push("Python");
         languages.push("C#");
-        
-        while (true) {        // TODO can you use a better loop condition?
+
+        // do-while loop runs the block of code at least once before checking the while condition
+        do{
             String oneLanguage = languages.pop();
             System.out.println(oneLanguage);
-        }
+        } while(!languages.isEmpty());
+
     }
     
     //Start of printLanguageList. Don't change or move this comment. The Autograder needs it.
@@ -74,15 +78,17 @@ public class Question_6_Fix_Code_No_Exception_Handling {
     //Start of wordCount. Don't change or move this comment, the Autograder needs it.
     
     public int wordCount(String sentence) {
-        
-        // TODO this code throws a NullPointerException if the String sentence is null.
-        // Add code to test if the String is null before splitting it.
-        // Return 0 if the String is null.
 
-        // can you write an if statement here?
-        
-        String[] words = sentence.split(" ");
-        return words.length;
+        // Add code to test if the String is null before splitting it.
+
+        // if sentence is null or empty...
+        if (sentence == null || sentence.isEmpty()) {
+            return 0;  // ...Return 0 if the String is null...
+        } else { //...else run next block of code.
+            String[] words = sentence.split(" ");
+            return words.length;
+        }
+
     }
     
     //End of wordCount. Don't change or move this comment, the Autograder needs it
