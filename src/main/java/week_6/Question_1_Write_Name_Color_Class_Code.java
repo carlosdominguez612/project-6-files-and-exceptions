@@ -42,17 +42,12 @@ public class Question_1_Write_Name_Color_Class_Code {
 
     public void writeToFile(String filename, String name, String favoriteColor, int classCode) {
 
-        // TODO write the three pieces of information to the file given by filename.
-        // TODO Add try-catch blocks to this method. This method should NOT declare that it
-        //  throws IOException or any other exceptions.
-
-
         // try and do file operations
         // try with resources - the resources created will automatically be closed and work will be saved
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(filename))) {
-            writer.write(name + "\n");
-            writer.write(favoriteColor + "\n");
-            writer.write(classCode + "\n");
+            writer.write(name + "\n"); // Writing to file
+            writer.write(favoriteColor + "\n"); // Writing to file
+            writer.write(classCode + "\n"); // Needs newline to write as String
 
         } catch (IOException e) { // if there's an error, run this code
             System.out.println("Error writing to file." + e);
@@ -63,18 +58,15 @@ public class Question_1_Write_Name_Color_Class_Code {
 
     public void printDataFromFile(String filename) {
 
-        // TODO read in the data from the file, and print it.
-        // TODO Add try-catch blocks to this method.
-        //  This method should NOT declare that it throws IOException or any other exceptions.
-
+        //try with resources. Try to read from file. Any errors, jump to catch.
         try (BufferedReader bufferedReader = new BufferedReader(new FileReader(filename))) {
 
-            String line = bufferedReader.readLine();
-            while (line != null) {
-                System.out.println(line);
-                line = bufferedReader.readLine();
+            String line = bufferedReader.readLine(); // reading the first line
+            while (line != null) { // loop if file contains data
+                System.out.println(line); // prints every line that is read
+                line = bufferedReader.readLine(); // read the next line
             }
-        } catch (IOException e) {
+        } catch (IOException e) { // if any errors when try to read, jump to this catch block
             System.out.println("Error reading file." + e);
         }
  

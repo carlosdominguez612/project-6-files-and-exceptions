@@ -22,12 +22,9 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="Question 1 finished!">
+    <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="Question 2 finished!&#10;Need to add comments!!">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/week_6/Question_1_Write_Name_Color_Class_Code.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_6/Question_1_Write_Name_Color_Class_Code.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/week_6/Question_2_Write_Recycling_Report.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_6/Question_2_Write_Recycling_Report.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/week_6/Question_1_Write_Name_Color_Class_Code.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/week_6/Question_1_Write_Name_Color_Class_Code.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/week_6/Question_2_Write_Recycling_Report.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/week_6/Question_2_Write_Recycling_Report.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,24 +45,24 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "da0134xh"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;da0134xh&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/mctc-itec/lab-6-files-and-exceptions-da0134xh",
-    "accountId": "4bd98229-c4ba-4a1c-86f5-f21d20b17825"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mctc-itec/lab-6-files-and-exceptions-da0134xh&quot;,
+    &quot;accountId&quot;: &quot;4bd98229-c4ba-4a1c-86f5-f21d20b17825&quot;
   }
-}]]></component>
+}</component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="1QqS5S1Qm1XkSJPhfQhJBGd1uSQ" />
   <component name="ProjectInspectionProfilesVisibleTreeState">
     <entry key="Project Default">
@@ -178,7 +175,7 @@
     "WebServerToolWindowFactoryState": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/ladmin/development/java/class_autograder_labs/JAG_6_2019",
+    "last_opened_file_path": "C:/Users/16124/IdeaProjects/lab-6-files-and-exceptions-da0134xh",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -187,7 +184,7 @@
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "reference.settingsdialog.project.grazie",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -582,7 +579,8 @@
       <workItem from="1635549824362" duration="191000" />
       <workItem from="1637158230251" duration="602000" />
       <workItem from="1666217369452" duration="285000" />
-      <workItem from="1729788519947" duration="15225000" />
+      <workItem from="1729788519947" duration="16371000" />
+      <workItem from="1729846613414" duration="821000" />
     </task>
     <task id="LOCAL-00017" summary="Placeholder file to make git include the /data/ directory in the project">
       <created>1504554530648</created>
@@ -927,7 +925,7 @@
       <option name="project" value="LOCAL" />
       <updated>1635549999954</updated>
     </task>
-    <option name="localTasksCounter" value="67" />
+    <option name="localTasksCounter" value="69" />
     <servers />
   </component>
   <component name="TodoView">
@@ -968,7 +966,6 @@
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="CHECK_NEW_TODO" value="false" />
-    <MESSAGE value="Removed extra space character in Q7 test" />
     <MESSAGE value="Better test fail message for Q2 writing to wrong file" />
     <MESSAGE value="change lab number to 6, remove one question" />
     <MESSAGE value="q1 using temp files" />
@@ -993,7 +990,12 @@
     <MESSAGE value="It's the FILE separator" />
     <MESSAGE value="remove unused dependencies" />
     <MESSAGE value="Question 1 finished!" />
-    <option name="LAST_COMMIT_MESSAGE" value="Question 1 finished!" />
+    <MESSAGE value="Question 2 finished!&#10;Need to add comments!!" />
+    <option name="LAST_COMMIT_MESSAGE" value="Question 2 finished!&#10;Need to add comments!!" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
   <component name="antWorkspaceConfiguration">
     <option name="IS_AUTOSCROLL_TO_SOURCE" value="false" />

@@ -166,18 +166,23 @@ public class Question_2_Write_Recycling_Report {
         // Example: if cratesPerHouse is { 1, 0, 3, 0, 2 } the max is 3, and the largest value
         // is in position 2 of the array. So this method should return 2.
 
-        // Creating a new ArrayList that copies the values of the cratesPerHouse List from the main method.
-        List<Integer> newCratesPerHouse = new ArrayList<>();
-        for (int number : cratesPerHouse) {
-            newCratesPerHouse.add(number); // adding the values into new ArrayList
+
+        int largestValue = cratesPerHouse[0];
+        int indexOfLargestValue = 0;
+
+        for (int crateCount : cratesPerHouse) {
+            if (crateCount > largestValue) {
+                largestValue = crateCount;
+            }
         }
 
-        // Can now work with ArrayList methods to make life easier.
-        int max = Collections.max(newCratesPerHouse);
-        int index = newCratesPerHouse.indexOf(max);
-        System.out.println("This is the house with the most: " + index);
+        for (int i = 0 ; i < cratesPerHouse.length ; i++) {
+            if (cratesPerHouse[i] == largestValue) {
+                indexOfLargestValue = i;
+            }
+        }
 
-        return index;
+        return indexOfLargestValue;
     }
     
     
