@@ -48,19 +48,26 @@ package week_6;
  */
 public class Question_4_Exception_Handling_Questions {
     
-    // TODO answer in the form of an interview question. Write as much as you need in each String
-    
-    // TODO include your sources in comments.
-    
     // This question will be graded manually. All the test does is check that you wrote something.
     
-    String q1_pros_of_checked_exceptions = "";   //TODO Fill this in with your answer
-    String q2_cons_of_checked_exceptions = "";   //TODO Fill this in with your answer, at least 2 reasons
-    String q3_your_opinion_on_java_having_checked_and_unchecked_exceptions = ""; // TODO fill this in with your opinion
+    String q1_pros_of_checked_exceptions = "It helps with documenting code. When a method" +
+            "declares the exceptions it can throw, it provides valuable information about what could go wrong." +
+            "Source: chatGPT.com";
+    String q2_cons_of_checked_exceptions = "Dealing with checked exceptions requires more code," +
+            "which may lead to cluttered code, especially in larger applications. Checked exceptions can often be" +
+            "left ignored and/or passed to other methods, which can lead to hidden bugs. " +
+            "Source: chatGPT.com";
+    String q3_your_opinion_on_java_having_checked_and_unchecked_exceptions = "Checked exceptions are great! The " +
+            "average user will not know what a nullPointerException is or any other type of exception " +
+            "for that matter. Developers do, or should. Having the developer deal with this makes sense.";
     
     
     // Why is it often better to anticipate and try to prevent errors, vs. letting exceptions be thrown and then catch them?
     
-    String[] q4_why_is_it_better_to_anticipate_and_prevent_errors = { "", "" };  // TODO fill this in. At least 2 reasons.
+    String[] q4_why_is_it_better_to_anticipate_and_prevent_errors = { "It's better to anticipate errors " +
+            "because it forces you to think like the user. Human errors happen, and your code must be able to " +
+            "handle those mistakes in most cases. It's also better to anticipate errors and handle them from " +
+            "the start, so that there's less maintenance in the future. Maintaining code and making updates " +
+            "can be costly." };
     
 }
