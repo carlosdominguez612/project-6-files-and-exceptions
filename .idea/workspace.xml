@@ -22,10 +22,8 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="Question 6 finished!">
+    <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="Question 7 finished!">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/week_6/Question_7_Write_Operating_System_Info_To_File_In_Data_Directory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_6/Question_7_Write_Operating_System_Info_To_File_In_Data_Directory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/week_6/Question_6_Fix_Code_No_Exception_Handling.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/week_6/Question_6_Fix_Code_No_Exception_Handling.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -180,6 +178,8 @@
     "JUnit.Question_4_Exception_Handling_QuestionsTest.executor": "Run",
     "JUnit.Question_5_Add_Exception_HandlingTest.executor": "Run",
     "JUnit.Question_6_Fix_Code_No_Exception_HandlingTest.executor": "Run",
+    "JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest.executor": "Run",
+    "JUnit.week_6 in Java_Auto_Grader_6.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "WebServerToolWindowFactoryState": "false",
     "git-widget-placeholder": "main",
@@ -219,7 +219,7 @@
       <recent name="$PROJECT_DIR$/src/main/java/week_5" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest">
+  <component name="RunManager" selected="JUnit.week_6 in Java_Auto_Grader_6">
     <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android App">
       <option name="DEPLOY" value="true" />
       <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
@@ -416,22 +416,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Question_4_Exception_Handling_QuestionsTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="Java_Auto_Grader_6" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="week_6.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="week_6" />
-      <option name="MAIN_CLASS_NAME" value="week_6.Question_4_Exception_Handling_QuestionsTest" />
-      <option name="TEST_OBJECT" value="class" />
-      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="Question_5_Add_Exception_HandlingTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="Java_Auto_Grader_6" />
       <extension name="coverage">
@@ -487,6 +471,21 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="week_6 in Java_Auto_Grader_6" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Java_Auto_Grader_6" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="week_6.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="week_6" />
+      <option name="TEST_OBJECT" value="package" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration default="true" type="JetRunConfigurationType">
       <module name="Java_Auto_Grader_5_6_7" />
       <method v="2">
@@ -519,18 +518,18 @@
     </configuration>
     <list>
       <item itemvalue="Application.Question_5_Add_Exception_Handling" />
-      <item itemvalue="JUnit.Question_4_Exception_Handling_QuestionsTest" />
       <item itemvalue="JUnit.Question_5_Add_Exception_HandlingTest" />
       <item itemvalue="JUnit.Question_6_Fix_Code_No_Exception_HandlingTest" />
+      <item itemvalue="JUnit.week_6 in Java_Auto_Grader_6" />
       <item itemvalue="JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.week_6 in Java_Auto_Grader_6" />
         <item itemvalue="JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest" />
         <item itemvalue="JUnit.Question_6_Fix_Code_No_Exception_HandlingTest" />
         <item itemvalue="JUnit.Question_5_Add_Exception_HandlingTest" />
         <item itemvalue="Application.Question_5_Add_Exception_Handling" />
-        <item itemvalue="JUnit.Question_4_Exception_Handling_QuestionsTest" />
       </list>
     </recent_temporary>
   </component>
@@ -590,7 +589,7 @@
       <workItem from="1637158230251" duration="602000" />
       <workItem from="1666217369452" duration="285000" />
       <workItem from="1729788519947" duration="16371000" />
-      <workItem from="1729846613414" duration="17562000" />
+      <workItem from="1729846613414" duration="17873000" />
     </task>
     <task id="LOCAL-00017" summary="Placeholder file to make git include the /data/ directory in the project">
       <created>1504554530648</created>
@@ -935,7 +934,7 @@
       <option name="project" value="LOCAL" />
       <updated>1635549999954</updated>
     </task>
-    <option name="localTasksCounter" value="77" />
+    <option name="localTasksCounter" value="79" />
     <servers />
   </component>
   <component name="TodoView">
@@ -976,7 +975,6 @@
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="CHECK_NEW_TODO" value="false" />
-    <MESSAGE value="rename packages" />
     <MESSAGE value="Q7" />
     <MESSAGE value="remove imports" />
     <MESSAGE value="replace temporary_directory_for_test_files" />
@@ -1001,7 +999,8 @@
     <MESSAGE value="Question 4 finished!" />
     <MESSAGE value="Question 5 finished!" />
     <MESSAGE value="Question 6 finished!" />
-    <option name="LAST_COMMIT_MESSAGE" value="Question 6 finished!" />
+    <MESSAGE value="Question 7 finished!" />
+    <option name="LAST_COMMIT_MESSAGE" value="Question 7 finished!" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

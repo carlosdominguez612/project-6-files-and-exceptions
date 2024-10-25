@@ -103,7 +103,7 @@ public class Question_7_Write_Operating_System_Info_To_File_In_Data_Directory {
     
     public static void writeOSName() {
         
-        // TODO write the name of the operating system running this code to a file
+        //  write the name of the operating system running this code to a file
         //  in the data directory called os.txt
 
         // Hint: https://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html
@@ -133,6 +133,7 @@ public class Question_7_Write_Operating_System_Info_To_File_In_Data_Directory {
         System.out.println(OS); //Testing
         System.out.println(fullPath); //Testing
 
+        // try with resources. Creating and writing to file.
         try (BufferedWriter bufferedWriter = new BufferedWriter(new FileWriter(fullPath))) {
             bufferedWriter.write(OS); // writing OS variable to file. variable is operating system name
         } catch (IOException e) { // catching all IOExceptions and printing message

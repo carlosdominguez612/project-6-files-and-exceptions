@@ -1,0 +1,3 @@
+House 0 recycled 2 crates
+House 1 recycled 4 crates
+House 2 recycled 0 crates
