@@ -22,8 +22,7 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="Question 2 finished!&#10;Need to add comments!!">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="Question 1 finished!">
       <change beforePath="$PROJECT_DIR$/src/main/java/week_6/Question_2_Write_Recycling_Report.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_6/Question_2_Write_Recycling_Report.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -580,7 +579,7 @@
       <workItem from="1637158230251" duration="602000" />
       <workItem from="1666217369452" duration="285000" />
       <workItem from="1729788519947" duration="16371000" />
-      <workItem from="1729846613414" duration="821000" />
+      <workItem from="1729846613414" duration="2514000" />
     </task>
     <task id="LOCAL-00017" summary="Placeholder file to make git include the /data/ directory in the project">
       <created>1504554530648</created>
@@ -925,7 +924,7 @@
       <option name="project" value="LOCAL" />
       <updated>1635549999954</updated>
     </task>
-    <option name="localTasksCounter" value="69" />
+    <option name="localTasksCounter" value="70" />
     <servers />
   </component>
   <component name="TodoView">
@@ -989,9 +988,9 @@
     <MESSAGE value="java 16" />
     <MESSAGE value="It's the FILE separator" />
     <MESSAGE value="remove unused dependencies" />
-    <MESSAGE value="Question 1 finished!" />
     <MESSAGE value="Question 2 finished!&#10;Need to add comments!!" />
-    <option name="LAST_COMMIT_MESSAGE" value="Question 2 finished!&#10;Need to add comments!!" />
+    <MESSAGE value="Question 1 finished!" />
+    <option name="LAST_COMMIT_MESSAGE" value="Question 1 finished!" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
