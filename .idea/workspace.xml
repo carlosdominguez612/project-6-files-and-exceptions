@@ -24,6 +24,7 @@
   <component name="ChangeListManager">
     <list default="true" id="973dfb87-52db-448c-966c-e7a5a696eb0a" name="Default" comment="Question 7 finished!">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/week_6/Question_7_Write_Operating_System_Info_To_File_In_Data_Directory.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/week_6/Question_7_Write_Operating_System_Info_To_File_In_Data_Directory.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -165,38 +166,38 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Question_2_Write_Recycling_Report.executor": "Run",
-    "Application.Question_3_Read_Recycling_Report.executor": "Run",
-    "Application.Question_5_Add_Exception_Handling.executor": "Run",
-    "Application.Question_6_Fix_Code_No_Exception_Handling.executor": "Run",
-    "Application.Question_7_Write_Operating_System_Info_To_File_In_Data_Directory.executor": "Run",
-    "JUnit.Question_1_Write_Name_Color_Class_CodeTest.executor": "Run",
-    "JUnit.Question_2_Write_Recycling_ReportTest.executor": "Run",
-    "JUnit.Question_3_Read_Recycling_ReportTest.executor": "Run",
-    "JUnit.Question_4_Exception_Handling_QuestionsTest.executor": "Run",
-    "JUnit.Question_5_Add_Exception_HandlingTest.executor": "Run",
-    "JUnit.Question_6_Fix_Code_No_Exception_HandlingTest.executor": "Run",
-    "JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest.executor": "Run",
-    "JUnit.week_6 in Java_Auto_Grader_6.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/16124/IdeaProjects/lab-6-files-and-exceptions-da0134xh",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "editor.preferences.fonts.default",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Question_2_Write_Recycling_Report.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_3_Read_Recycling_Report.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_5_Add_Exception_Handling.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_6_Fix_Code_No_Exception_Handling.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_7_Write_Operating_System_Info_To_File_In_Data_Directory.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_1_Write_Name_Color_Class_CodeTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_2_Write_Recycling_ReportTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_3_Read_Recycling_ReportTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_4_Exception_Handling_QuestionsTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_5_Add_Exception_HandlingTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_6_Fix_Code_No_Exception_HandlingTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.week_6 in Java_Auto_Grader_6.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/16124/IdeaProjects/lab-6-files-and-exceptions-da0134xh&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateTestDialog.RecentsKey">
       <recent name="week_5" />
@@ -219,7 +220,7 @@
       <recent name="$PROJECT_DIR$/src/main/java/week_5" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.week_6 in Java_Auto_Grader_6">
+  <component name="RunManager" selected="JUnit.week_6 in Java_Auto_Grader_6 (1)">
     <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android App">
       <option name="DEPLOY" value="true" />
       <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
@@ -396,20 +397,6 @@
       <setting name="rowsRange" value="" />
       <method />
     </configuration>
-    <configuration name="Question_5_Add_Exception_Handling" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="week_6.Question_5_Add_Exception_Handling" />
-      <module name="Java_Auto_Grader_6" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="week_6.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration default="true" type="Application" factoryName="Application">
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <method v="2">
@@ -471,6 +458,15 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="week_6 in Java_Auto_Grader_6 (1)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Java_Auto_Grader_6" />
+      <option name="TEST_OBJECT" value="directory" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <dir value="$PROJECT_DIR$/src/test/java/week_6" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="week_6 in Java_Auto_Grader_6" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="Java_Auto_Grader_6" />
       <extension name="coverage">
@@ -517,7 +513,7 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Application.Question_5_Add_Exception_Handling" />
+      <item itemvalue="JUnit.week_6 in Java_Auto_Grader_6 (1)" />
       <item itemvalue="JUnit.Question_5_Add_Exception_HandlingTest" />
       <item itemvalue="JUnit.Question_6_Fix_Code_No_Exception_HandlingTest" />
       <item itemvalue="JUnit.week_6 in Java_Auto_Grader_6" />
@@ -525,11 +521,11 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.week_6 in Java_Auto_Grader_6 (1)" />
         <item itemvalue="JUnit.week_6 in Java_Auto_Grader_6" />
         <item itemvalue="JUnit.Question_7_Write_Operating_System_Info_To_File_In_Data_DirectoryTest" />
         <item itemvalue="JUnit.Question_6_Fix_Code_No_Exception_HandlingTest" />
         <item itemvalue="JUnit.Question_5_Add_Exception_HandlingTest" />
-        <item itemvalue="Application.Question_5_Add_Exception_Handling" />
       </list>
     </recent_temporary>
   </component>
@@ -589,7 +585,7 @@
       <workItem from="1637158230251" duration="602000" />
       <workItem from="1666217369452" duration="285000" />
       <workItem from="1729788519947" duration="16371000" />
-      <workItem from="1729846613414" duration="17873000" />
+      <workItem from="1729846613414" duration="18769000" />
     </task>
     <task id="LOCAL-00017" summary="Placeholder file to make git include the /data/ directory in the project">
       <created>1504554530648</created>
@@ -934,7 +930,7 @@
       <option name="project" value="LOCAL" />
       <updated>1635549999954</updated>
     </task>
-    <option name="localTasksCounter" value="79" />
+    <option name="localTasksCounter" value="80" />
     <servers />
   </component>
   <component name="TodoView">
